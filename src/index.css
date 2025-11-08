@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+    color-scheme: dark;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply m-0 flex min-w-80 min-h-screen overflow-hidden;
+    @apply bg-gradient-to-br from-dark-900 to-dark-950;
+    @apply text-gray-100;
+  }
+
+  #root {
+    @apply w-full h-screen overflow-hidden;
+  }
+
+  button {
+    @apply rounded-lg border border-transparent;
+    @apply px-5 py-2.5 text-base font-medium;
+    @apply transition-all duration-300;
+    @apply focus:outline-none focus-visible:ring-4 focus-visible:ring-primary-500/50;
+  }
+}
+
+@layer utilities {
+  .glass-effect {
+    @apply bg-black/20 backdrop-blur-md;
+    @apply border border-white/10;
+  }
+}
